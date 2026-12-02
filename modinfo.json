@@ -1,0 +1,11 @@
+{
+  "modid": "BuildersCompanion",
+  "name": "Builder's Companion",
+  "author": "KONDURI (RAVITEJAanand)",
+  "version": "1.0.0",
+  "description": "Raft upkeep for Raft 1.1.01: Health Scanner, Repair All, Reinforce All, Shark Alert, Full Return (50-100% of materials back) and Look-at Info for chests, tanks and batteries, plus /bc chat commands.",
+  "targetVersion": "1.1.01",
+  "gameVersion": "1.1.01",
+  "isModPermanent": false,
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "name": "Builder's Companion",
+  "downloadUrl": "https://github.com/RAVITEJAanand/BuildersCompanion-RaftMod/releases",
+  "raftModdingUrl": "https://raftmodding.com/",
+  "notes": "v1.0.0: First release. Health Scanner, Repair All, Reinforce All, Shark Alert, Full Return and Look-at Info, with a Home menu, hotkeys and /bc chat commands."
+}

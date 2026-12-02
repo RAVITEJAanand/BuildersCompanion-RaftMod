@@ -1,0 +1,24 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE / Editor files
+.vs/
+.idea/
+.vscode/
+
+# Operating System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Release drafts and page media (not part of the repo)
+Release/media/
+Release/nexus-description.txt
+Release/release-texts.md
